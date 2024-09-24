@@ -1,9 +1,8 @@
 # 임베디드 시스템 2주차
 ## 목차
-Raspberry pi의 버전별, SoC의 발전
-Raspberry pi를 이용한 실생활 응용 사례
-SSH, PuTTY, VNC에 대해
-느낀점
+[Raspberry pi의 버전별, SoC의 발전](https://github.com/changook123/Embedded/wiki/임베디드-시스템-2주차#Raspberry-pi의-버전별,-SoC의-발전)<p>
+[Raspberry pi를 이용한 실생활 응용 사례](https://github.com/changook123/Embedded/wiki/임베디드-시스템-2주차#Raspberry-pi를-이용한-실생활-응용-사례)<p>
+[SSH, PuTTY, VNC에 대해](https://github.com/changook123/Embedded/wiki/임베디드-시스템-2주차#SSH,-PuTTY,-VNC에-대해)<p>
 
 ## Raspberry pi의 버전별 발전
 
